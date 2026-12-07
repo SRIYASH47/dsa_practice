@@ -12,3 +12,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0011 | [Container with most water](https://leetcode.com) |Medium|[C++](./containerwithmostwater.cpp) | $O(\log n)$|$O(n)$ |
 | 0540 | [Single element in a sorted array](https://leetcode.com) |Medium|[C++](./singleelementinasortedarray.cpp) | $O(\log n)$|$O(1)$ |
 | 0268 | [Missing Number](https://leetcode.com) | Easy   | [C++](./missingnumber.cpp)   | $O(n)$ | $O(1)$ |
+| 0217 | [Contains Duplicate](https://leetcode.com) | Easy   | [C++](./containsduplicate.cpp)   | $O(n)$ | $O(n)$ |
