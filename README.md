@@ -13,4 +13,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0540 | [Single element in a sorted array](https://leetcode.com) |Medium|[C++](./singleelementinasortedarray.cpp) | $O(\log n)$|$O(1)$ |
 | 0268 | [Missing Number](https://leetcode.com) | Easy   | [C++](./missingnumber.cpp)   | $O(n)$ | $O(1)$ |
 | 0217 | [Contains Duplicate](https://leetcode.com) | Easy   | [C++](./containsduplicate.cpp)   | $O(n)$ | $O(n)$ |
-| 0476 | [Number Compliment](https://leetcode.com) | Easy   | [C++](./numbercomplement.cpp)   | $O(\log n)$ | $O(1)$ |
+| 0292 | [Nim Game](https://leetcode.com) | Easy   | [C++](./nimgame.cpp)   | $O(1)$ | $O(1)$ |
