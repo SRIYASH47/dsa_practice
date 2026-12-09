@@ -7,6 +7,7 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | # | Problem | Difficulty | Solution | Time | Space |
 | :---: | :--- | :---: | :---: | :---: | :---: |
 | 0007 | [Reverse Integer](https://leetcode.com) | Medium | [C++](./reverseinteger.cpp) | $O(\log_{10} x)$ | $O(1)$ |
+| 0027 | [Remove Element](https://leetcode.com) | Easy | [C++](./removeelement.cpp) | $O(n)$ | $O(1)$ |
 | 0050 | [Pow(x, n)](https://leetcode.com) | Medium | [C++](./powerofx.cpp) | $O(\log n)$ | $O(1)$ |
 | 0001 | [Two Sum](https://leetcode.com) | Easy   | [C++](./twosum.cpp)   | $O(n\log n)$ | $O(n)$ |
 | 0011 | [Container with most water](https://leetcode.com) |Medium|[C++](./containerwithmostwater.cpp) | $O(\log n)$|$O(n)$ |
