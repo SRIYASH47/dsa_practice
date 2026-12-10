@@ -19,4 +19,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0231 | [Power of Two](https://leetcode.com) | Easy   | [C++](./poweroftwo.cpp)   | $O(\log n)$ | $O(1)$ |
 | 0118 | [Pascal's Triangle](https://leetcode.com) | Easy   | [C++](./pascalstriangle.cpp)   | $O(n^2)$ | $O(n^2)$ |
 | 0168 | [Excel Sheet Column Title](https://leetcode.com) | [C++](./excelsheetcolumntitle.cpp) | Easy | $O(\log_{26} n)$ | $O(\log_{26} n)$ |
-
+| 0263 | [Ugly Number](https://leetcode.com) | Easy   | [C++](./uglynumber.cpp)   | $O(\log n)$ | $O(1)$ |
