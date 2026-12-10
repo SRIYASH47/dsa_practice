@@ -17,3 +17,6 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0476 | [Number Compliment](https://leetcode.com) | Easy   | [C++](./numbercomplement.cpp)   | $O(\log n)$ | $O(1)$ |
 | 0292 | [Nim Game](https://leetcode.com) | Easy   | [C++](./nimgame.cpp)   | $O(1)$ | $O(1)$ |
 | 0231 | [Power of Two](https://leetcode.com) | Easy   | [C++](./poweroftwo.cpp)   | $O(\log n)$ | $O(1)$ |
+| 0118 | [Pascal's Triangle](https://leetcode.com) | Easy   | [C++](./pascalstriangle.cpp)   | $O(n^2)$ | $O(n^2)$ |
+| 0168 | [Excel Sheet Column Title](https://leetcode.com) | [C++](./excelsheetcolumntitle.cpp) | Easy | $O(\log_{26} n)$ | $O(\log_{26} n)$ |
+
