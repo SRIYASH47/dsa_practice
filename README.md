@@ -21,3 +21,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0168 | [Excel Sheet Column Title](https://leetcode.com) |Easy  |[C++](./excelsheetcolumntitle.cpp) | $O(\log_{26} n)$ | $O(\log_{26} n)$ |
 | 0263 | [Ugly Number](https://leetcode.com) | Easy   | [C++](./uglynumber.cpp)   | $O(\log n)$ | $O(1)$ |
 | 0367 | [Perfect Square](https://leetcode.com) | Easy   | [C++](./perfectsquare.cpp)   | $O(\log n)$ | $O(1)$ |
+| 0349 | [Intersection of two Arrays](https://leetcode.com) | Easy   | [C++](./intersectionoftwoarrays.cpp)   | $O(n \log n + m \log m)$ | $O(\log n + \log m)$ |
