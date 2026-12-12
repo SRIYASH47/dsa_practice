@@ -23,3 +23,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0367 | [Perfect Square](https://leetcode.com) | Easy   | [C++](./perfectsquare.cpp)   | $O(\log n)$ | $O(1)$ |
 | 0349 | [Intersection of two Arrays](https://leetcode.com) | Easy   | [C++](./intersectionoftwoarrays.cpp)   | $O(n \log n + m \log m)$ | $O(\log n + \log m)$ |
 | 0461 | [Hamming Distance](https://leetcode.com) | Easy   | [C++](./hammingdistance.cpp)   | $O(1)$ | $O(1)$ |
+| 0389 | [Find The Difference](https://leetcode.com) | Easy   | [C++](./findthedifference.cpp)   | $O(n\log n)$ | $O(1)$ |
