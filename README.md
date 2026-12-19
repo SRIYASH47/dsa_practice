@@ -26,3 +26,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0389 | [Find The Difference](https://leetcode.com) | Easy   | [C++](./findthedifference.cpp)   | $O(n\log n)$ | $O(1)$ |
 | 0504 | [Base 7](https://leetcode.com) | Easy   | [C++](./base7.cpp)   | $O(\log_{7} \lvert n \rvert)$ | $O(\log_{7} \lvert n \rvert)$ |
 | 0383 | [Ransom Note](https://leetcode.com) | Easy   | [C++](./ransomnote.cpp)   | $O(m+n)$ | $O(1)$ |
+| 0350 | [Intersection of two Arrays](https://leetcode.com) | Easy   | [C++](./intersectionoftwoarrays2.cpp)   | $O(p\log p +q\log q)$ | $O(min(p,q))$ |
