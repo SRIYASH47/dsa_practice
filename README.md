@@ -28,3 +28,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0383 | [Ransom Note](https://leetcode.com) | Easy   | [C++](./ransomnote.cpp)   | $O(m+n)$ | $O(1)$ |
 | 0350 | [Intersection of two Arrays](https://leetcode.com) | Easy   | [C++](./intersectionoftwoarrays2.cpp)   | $O(p\log p +q\log q)$ | $O(min(p,q))$ |
 | 0171 | [Excel Sheet Column Number](https://leetcode.com) |Easy  |[C++](./excelsheetcolumnnumber.cpp) | $O(n)$ | $O(1)$ |
+| 0014 | [Longest Common Prefix](https://leetcode.com) | Easy   | [C++](./longestcommonprefix.cpp)   | $O(m.n)$ | $O(m)$ |
