@@ -30,3 +30,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0171 | [Excel Sheet Column Number](https://leetcode.com) |Easy  |[C++](./excelsheetcolumnnumber.cpp) | $O(n)$ | $O(1)$ |
 | 0014 | [Longest Common Prefix](https://leetcode.com) | Easy   | [C++](./longestcommonprefix.cpp)   | $O(m.n)$ | $O(m)$ |
 | 0033 | [Search in a Rotated Sorted Array](https://leetcode.com) | Medium   | [C++](./searchinarotatedsortedarray.cpp)   | $O(\log n)$ | $O(1)$ |
+| 0059 | [Spiral Matrix II](https://leetcode.com) | Medium   | [C++](./spiralmatrix2.cpp)   | $O(n^2)$ | $O(1)$ |
