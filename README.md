@@ -31,3 +31,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0014 | [Longest Common Prefix](https://leetcode.com) | Easy   | [C++](./longestcommonprefix.cpp)   | $O(m.n)$ | $O(m)$ |
 | 0033 | [Search in a Rotated Sorted Array](https://leetcode.com) | Medium   | [C++](./searchinarotatedsortedarray.cpp)   | $O(\log n)$ | $O(1)$ |
 | 0059 | [Spiral Matrix II](https://leetcode.com) | Medium   | [C++](./spiralmatrix2.cpp)   | $O(n^2)$ | $O(1)$ |
+| 0074 | [Search a 2D Matrix](https://leetcode.com) | Medium   | [C++](./searcha2dmatrix.cpp)   | $O\log(m*n)$ | $O(1)$ |
