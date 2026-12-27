@@ -35,3 +35,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0191 | [Number of 1 Bits](https://leetcode.com) | Easy   | [C++](./numberof1bits.cpp)   | $O(1)$ | $O(1)$ |
 | 0190 | [Reverse Bits](https://leetcode.com) | Easy   | [C++](./reversebits.cpp)   | $O(\log n)$ | $O(1)$ |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com) | Easy   | [C++](./togglelightbulbs.cpp)   | $O(n^2)$ | $O(n)$ |
+| 0034 | [Find first and last position of element in sorted array](https://leetcode.com) | Medium   | [C++](./findfirstandlastpositionofelementinsortedarray.cpp)   | $O(\log n)$ | $O(1)$ |
