@@ -38,3 +38,4 @@ My daily Data Structures & Algorithms practice and LeetCode solutions written in
 | 0034 | [Find first and last position of element in sorted array](https://leetcode.com) | Medium   | [C++](./findfirstandlastpositionofelementinsortedarray.cpp)   | $O(\log n)$ | $O(1)$ |
 | 0015 | [3Sum](https://leetcode.com) | Medium   | [C++](./3sum.cpp)   | $O(n\log n+n^2)$ | $O(\log n)$ |
 | 0018 | [4Sum](https://leetcode.com) | Medium   | [C++](./4sum.cpp)   | $O(n\log n+n^3)$ | $O(\log n)$ |
+| 0075 | [Sort Colors](https://leetcode.com) | Medium   | [C++](./sortcolors.cpp)   | $O(n)$ | $O(1)$ |
